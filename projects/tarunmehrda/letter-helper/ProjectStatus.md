@@ -24,7 +24,7 @@ Checked on 24 December 2026 against AOSSIE's [project requirements](https://gith
 ## Still needed before submitting
 
 - The contributor reads and signs [`CAA.md`](CAA.md).
-- The [demo video](https://www.youtube.com/watch?v=51DOwvnDBWQ) does not follow AOSSIE's video guide yet: it has no intro, closing card or subtitles, and is not 1920×1080.
+- The [demo video](https://www.youtube.com/watch?v=Ov9Cpy_hGkM) has AOSSIE's intro, subtitles and a closing card, but no voiceover yet.
 - A signing key for release builds. They are signed with the debug key now.
 
 ## Tried on an emulator

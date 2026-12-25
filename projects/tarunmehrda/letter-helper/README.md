@@ -50,7 +50,7 @@ The letters in the pictures are made up.
 
 **[Download the app for Android](https://github.com/tarunmehrda/Incubator-MobileApps/releases/tag/letter-helper-v0.1.0)** (test version, Android 7.0 or newer, 64-bit ARM phones)
 
-**[Watch the demo video](https://www.youtube.com/watch?v=51DOwvnDBWQ)** (32 seconds, recorded on an emulator, waiting times cut)
+**[Watch the demo video](https://www.youtube.com/watch?v=Ov9Cpy_hGkM)** (76 seconds with subtitles, recorded on an emulator, waiting times cut)
 
 ---
 
