@@ -23,7 +23,7 @@ Checked on 24 December 2026 against AOSSIE's [project requirements](https://gith
 
 ## Still needed
 
-- The [demo video](https://www.youtube.com/watch?v=Ov9Cpy_hGkM) has AOSSIE's intro, subtitles and a closing card, but no voiceover yet.
+- The [demo video](https://www.youtube.com/watch?v=Xlr-Q2I9XaU) has AOSSIE's intro, subtitles and a closing card. Its voice is computer-generated, not the contributor's own yet.
 - A signing key for release builds. They are signed with the debug key now.
 
 ## Tried on an emulator
