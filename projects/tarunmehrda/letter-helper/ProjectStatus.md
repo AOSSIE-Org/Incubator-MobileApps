@@ -19,7 +19,7 @@ Checked on 24 December 2026 against AOSSIE's [project requirements](https://gith
 | AUDIT-01, AUDIT-02 Peer audit | Not met, needs a person | |
 | SEC-01 to SEC-03 Security review | Not met | |
 | MOB-01 AOSSIE logo on the splash screen | Met | [`lib/ui/splash_screen.dart`](lib/ui/splash_screen.dart) |
-| LAUNCH-01 to LAUNCH-11 | Not met | The app is not released |
+| LAUNCH-01 to LAUNCH-11 | Not met | Only a [test version](https://github.com/tarunmehrda/Incubator-MobileApps/releases/tag/letter-helper-v0.1.0) can be downloaded |
 
 ## Still needed before submitting
 
