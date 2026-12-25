@@ -21,9 +21,8 @@ Checked on 24 December 2026 against AOSSIE's [project requirements](https://gith
 | MOB-01 AOSSIE logo on the splash screen | Met | [`lib/ui/splash_screen.dart`](lib/ui/splash_screen.dart) |
 | LAUNCH-01 to LAUNCH-11 | Not met | Only a [test version](https://github.com/tarunmehrda/Incubator-MobileApps/releases/tag/letter-helper-v0.1.0) can be downloaded |
 
-## Still needed before submitting
+## Still needed
 
-- The contributor reads and signs [`CAA.md`](CAA.md).
 - The [demo video](https://www.youtube.com/watch?v=Ov9Cpy_hGkM) has AOSSIE's intro, subtitles and a closing card, but no voiceover yet.
 - A signing key for release builds. They are signed with the debug key now.
 
