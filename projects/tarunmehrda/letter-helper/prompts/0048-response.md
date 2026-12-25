@@ -1,0 +1,1 @@
+There was no recording of the contributor's voice, so I added a computer voice (Windows' built-in "Ravi", Indian English) that reads the subtitles, and published the new video as Public: https://www.youtube.com/watch?v=Xlr-Q2I9XaU. The README, the project status and the pull request now link to it. The contributor can replace the voice with their own.
